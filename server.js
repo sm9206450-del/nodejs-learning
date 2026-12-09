@@ -1,6 +1,6 @@
 const http = require('http');
 const server = http.createServer((req, res) => {
-    res.write('Amat Prothom Node.js server kaj korchhe!');
+    res.write('Amar Prothom Node.js server kaj korchhe!');
     res.end();
 });
 
